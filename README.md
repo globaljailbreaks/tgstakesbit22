@@ -1,0 +1,2 @@
+# tgstakesbit22
+stake
